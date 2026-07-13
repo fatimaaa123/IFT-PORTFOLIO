@@ -1,0 +1,232 @@
+/* ==========================
+   GENERAL STYLING
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* ==========================
+   NAVIGATION
+========================== */
+
+nav{
+    background:#1565c0;
+    padding:15px;
+    text-align:center;
+}
+
+nav ul{
+    list-style:none;
+}
+
+nav ul li{
+    display:inline-block;
+    margin:8px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    padding:10px 15px;
+}
+
+nav ul li a:hover{
+    background:white;
+    color:#1565c0;
+    border-radius:5px;
+}
+
+/* ==========================
+   MAIN CONTENT
+========================== */
+
+main{
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
+}
+
+section{
+    background:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+section h2{
+    color:#1565c0;
+    margin-bottom:15px;
+    font-size:30px;
+}
+
+section p,
+section li{
+    font-size:18px;
+}
+
+ul{
+    padding-left:25px;
+}
+
+/* ==========================
+   PROFILE IMAGE
+========================== */
+
+img{
+    display:block;
+    width:220px;
+    margin:20px auto;
+    border-radius:50%;
+    border:4px solid #1565c0;
+}
+
+/* ==========================
+   TABLE
+========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table, th, td{
+    border:1px solid #ddd;
+}
+
+th{
+    background:#1565c0;
+    color:white;
+}
+
+th, td{
+    padding:12px;
+    text-align:center;
+}
+
+/* ==========================
+   FORM
+========================== */
+
+label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    margin-top:20px;
+    background:#1565c0;
+    color:white;
+    padding:12px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#0d47a1;
+}
+
+/* ==========================
+   AUDIO & VIDEO
+========================== */
+
+audio,
+video{
+    width:100%;
+    margin-top:15px;
+}
+
+/* ==========================
+   CERTIFICATE IMAGE
+========================== */
+
+.certificate img{
+    width:100%;
+    max-width:600px;
+    border-radius:8px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media (max-width:768px){
+
+    nav ul li{
+        display:block;
+        margin:10px 0;
+    }
+
+    header h1{
+        font-size:30px;
+    }
+
+    section h2{
+        font-size:24px;
+    }
+
+    img{
+        width:170px;
+    }
+
+    body{
+        font-size:16px;
+    }
+}
